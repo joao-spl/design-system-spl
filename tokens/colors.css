@@ -1,0 +1,64 @@
+:root{
+/* ---- Principais (use first, never alter) ---- */
+--spl-azul-medio:#00196A;
+--spl-cinza-claro:#E5E5E5;
+--spl-branco:#FFFFFF;
+
+/* ---- Destaque & contraste ---- */
+--spl-goiaba:#FF6E5A;
+--spl-azul-claro:#149CD8;
+
+/* ---- Apoio ---- */
+--spl-azul-escuro:#000D35;
+--spl-cinza-escuro:#B1B1B1;
+--spl-cinza-medio:#D0D0D0;
+
+/* ---- Working tints (derived, for UI states only — never for brand marks) ---- */
+--spl-azul-medio-90:rgba(0,25,106,.90);
+--spl-azul-medio-12:rgba(0,25,106,.12);
+--spl-azul-medio-06:rgba(0,25,106,.06);
+--spl-azul-claro-12:rgba(20,156,216,.12);
+--spl-goiaba-12:rgba(255,110,90,.12);
+--spl-cinza-f7:#F7F7F7;
+
+/* ---- Semantic aliases ---- */
+--text-strong:var(--spl-azul-escuro);
+--text-body:var(--spl-azul-medio);
+--text-muted:#5B6480;
+--text-inverse:var(--spl-branco);
+--text-accent:var(--spl-azul-claro);
+--text-link:var(--spl-azul-claro);
+--text-link-hover:var(--spl-azul-medio);
+
+--surface-page:var(--spl-branco);
+--surface-subtle:var(--spl-cinza-f7);
+--surface-muted:var(--spl-cinza-claro);
+--surface-card:var(--spl-branco);
+--surface-inverse:var(--spl-azul-medio);
+--surface-inverse-deep:var(--spl-azul-escuro);
+--surface-accent:var(--spl-azul-claro);
+--surface-highlight:var(--spl-goiaba);
+
+--border-subtle:var(--spl-cinza-claro);
+--border-default:var(--spl-cinza-medio);
+--border-strong:var(--spl-cinza-escuro);
+--border-focus:var(--spl-azul-claro);
+
+--action-primary:var(--spl-azul-medio);
+--action-primary-hover:var(--spl-azul-escuro);
+--action-primary-text:var(--spl-branco);
+--action-secondary-text:var(--spl-azul-medio);
+--action-accent:var(--spl-azul-claro);
+--action-accent-hover:#0D82B6;
+--action-highlight:var(--spl-goiaba);
+--action-highlight-hover:#F4573F;
+--action-disabled:var(--spl-cinza-medio);
+--action-disabled-text:#8A8A8A;
+
+/* Status: the brandbook defines no semantic status palette.
+   These reuse brand colours so nothing off-brand enters the UI. */
+--status-info:var(--spl-azul-claro);
+--status-success:#1E8E6A;
+--status-warning:var(--spl-goiaba);
+--status-danger:#C8402C;
+}

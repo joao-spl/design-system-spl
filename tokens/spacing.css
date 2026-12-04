@@ -1,0 +1,28 @@
+:root{
+--space-0:0;
+--space-1:4px;
+--space-2:8px;
+--space-3:12px;
+--space-4:16px;
+--space-5:24px;
+--space-6:32px;
+--space-7:48px;
+--space-8:64px;
+--space-9:96px;
+--space-10:128px;
+
+--gutter-page:24px;
+--gutter-page-lg:64px;
+--max-content:1200px;
+--max-prose:64ch;
+
+--control-h-sm:36px;
+--control-h-md:44px;
+--control-h-lg:56px;
+--control-pad-x:20px;
+
+/* Logo clear space & minimum sizes — Brandbook 02, p.18-19 */
+--logo-min-width:120px;
+--icon-min-width:32px;
+--logo-layout-ratio:0.0833; /* @kind other */ /* 1/12 of the layout's largest dimension */
+}

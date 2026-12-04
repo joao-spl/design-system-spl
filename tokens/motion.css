@@ -1,0 +1,11 @@
+:root{
+/* "Os pés sempre firmes no chão" — motion is calm and directional, no bounce. */
+--ease-standard:cubic-bezier(.2,.6,.2,1); /* @kind other */
+--ease-out:cubic-bezier(.16,.84,.44,1); /* @kind other */
+--ease-in:cubic-bezier(.5,0,.75,0); /* @kind other */
+--dur-fast:120ms; /* @kind other */
+--dur-base:220ms; /* @kind other */
+--dur-slow:420ms; /* @kind other */
+--motion-hover:all var(--dur-fast) var(--ease-standard); /* @kind other */
+--motion-enter:all var(--dur-base) var(--ease-out); /* @kind other */
+}

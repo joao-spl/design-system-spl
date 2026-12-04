@@ -1,0 +1,18 @@
+:root{
+/* The wordmark alternates square cuts and soft ends; UI mirrors that with
+   small radii on surfaces and full pills only on the icon/tag scale. */
+--radius-0:0;
+--radius-sm:4px;
+--radius-md:8px;
+--radius-lg:16px;
+--radius-xl:24px;
+--radius-pill:999px;
+
+--border-width:1px;
+--border-width-strong:2px;
+
+/* Boomerang cut — the brand's signature diagonal corner (Formas, p.42) */
+--cut-diagonal:28px;
+--clip-cut-br:polygon(0 0,100% 0,100% calc(100% - var(--cut-diagonal)),calc(100% - var(--cut-diagonal)) 100%,0 100%);
+--clip-cut-tl:polygon(var(--cut-diagonal) 0,100% 0,100% 100%,0 100%,0 var(--cut-diagonal));
+}

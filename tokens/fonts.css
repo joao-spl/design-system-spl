@@ -1,0 +1,7 @@
+/* Host Grotesk — the brand family (Brandbook, 05 Tipografia, p.33).
+   Variable weight 300-800 + italics. Served from Google Fonts: no licensed
+   binaries were supplied with the brand assets. Swap this @import for local
+   @font-face rules if SPL ships the woff2 files.
+   Ridley Grotesk (named by the brand team as a secondary/alternate) is a
+   commercial Fontfabric family with no webfont here — see readme.md. */
+@import url("https://fonts.googleapis.com/css2?family=Host+Grotesk:ital,wght@0,300..800;1,300..800&display=swap");
